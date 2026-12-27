@@ -1,0 +1,11 @@
+{
+  "name": "bhowmaverse-ai-labs",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "8 original gap-closing AI & CS projects (XAI, MLOps, Phishing, Deepfake CV, Container Security, RL Traffic, IoT Maintenance, Solidity Auditor) under one zero-dependency portal.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/all.test.mjs"
+  },
+  "license": "MIT"
+}

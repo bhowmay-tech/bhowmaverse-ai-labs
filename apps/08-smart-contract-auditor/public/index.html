@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Contract Security Auditor · BHOWMAVERSE AI Labs</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="/">← BACK TO ALL 8 LABS</a>
+    <div class="eyebrow">PDF 1 #120 · BLOCKCHAIN & WEB3 SECURITY</div>
+    <h1>Smart Contract Security Auditor</h1>
+    <p class="sub">Static Solidity SWC pattern scanner catching reentrancy, tx.origin auth flaws, selfdestruct, and outdated compilers.</p>
+    <div class="panel">
+    <label>SOLIDITY CONTRACT SOURCE</label>
+    <textarea id="sol" rows="9">pragma solidity ^0.7.6;
+contract Vault {
+  mapping(address => uint256) public balances;
+  function withdraw(uint256 amt) public {
+    require(tx.origin == msg.sender);
+    (bool ok,) = msg.sender.call{value: amt}("");
+    require(ok);
+    balances[msg.sender] -= amt;
+  }
+}</textarea>
+    <div style="margin-top:14px"><button id="runBtn">Audit Contract</button></div>
+  </div>
+  <div id="out" class="panel"></div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

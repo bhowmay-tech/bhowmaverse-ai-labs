@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deepfake Detection & Analysis · BHOWMAVERSE AI Labs</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="/">← BACK TO ALL 8 LABS</a>
+    <div class="eyebrow">PDF 1 #46 · COMPUTER VISION & SAFETY</div>
+    <h1>Deepfake Detection & Analysis</h1>
+    <p class="sub">Multi-forensic media analyzer combining blink cadence, lip-sync offset, ELA compression, EXIF, and FFT spectrum signals.</p>
+    <div class="panel">
+    <div class="grid">
+      <div><label>BLINK RATE (/MIN)</label><input id="blink" type="number" value="4" /></div>
+      <div><label>LIP-SYNC LAG (MS)</label><input id="lag" type="number" value="140" /></div>
+      <div><label>COMPRESSION ANOMALY (0–1)</label><input id="comp" type="number" step="0.05" value="0.68" /></div>
+      <div><label>HF NOISE RATIO (0–1)</label><input id="hf" type="number" step="0.05" value="0.24" /></div>
+      <div><label>METADATA EDITED?</label><select id="meta"><option value="true">Yes (stripped/re-encoded)</option><option value="false">No (camera intact)</option></select></div>
+    </div>
+    <div style="margin-top:14px"><button id="runBtn">Analyze Forensic Signals</button></div>
+  </div>
+  <div id="out" class="panel"></div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

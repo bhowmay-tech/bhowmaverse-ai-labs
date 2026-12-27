@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phishing Email Classifier · BHOWMAVERSE AI Labs</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="/">← BACK TO ALL 8 LABS</a>
+    <div class="eyebrow">PDF 1 #109 · CYBERSECURITY AI</div>
+    <h1>Phishing Email Classifier</h1>
+    <p class="sub">Multi-signal email analyzer inspecting urgency pressure, credential lures, spoofed senders, and risky URLs.</p>
+    <div class="panel">
+    <label>SENDER ADDRESS</label><input id="sender" value="security-alerts@gmail.com" />
+    <label>SUBJECT</label><input id="subject" value="URGENT: Your account will be suspended in 24 hours" />
+    <label>BODY</label><textarea id="body" rows="5">Please verify now and confirm your password and OTP at http://198.51.100.4/login to avoid being locked.</textarea>
+    <div style="margin-top:14px"><button id="runBtn">Scan Email</button></div>
+  </div>
+  <div id="out" class="panel"></div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IoT Predictive Maintenance Platform · BHOWMAVERSE AI Labs</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="/">← BACK TO ALL 8 LABS</a>
+    <div class="eyebrow">PDF 1 #138 · IOT & EDGE AI</div>
+    <h1>IoT Predictive Maintenance Platform</h1>
+    <p class="sub">Multi-sensor edge telemetry health scoring and Remaining Useful Life (RUL) estimator.</p>
+    <div class="panel">
+    <div class="grid">
+      <div><label>TEMPERATURE (°C)</label><input id="temp" type="number" value="78" /></div>
+      <div><label>VIBRATION (MM/S)</label><input id="vib" type="number" step="0.2" value="4.2" /></div>
+      <div><label>MOTOR CURRENT (A)</label><input id="cur" type="number" step="0.5" value="14.5" /></div>
+      <div><label>PRESSURE (BAR)</label><input id="pres" type="number" step="0.2" value="6.8" /></div>
+    </div>
+    <div style="margin-top:14px"><button id="runBtn">Evaluate Asset Health</button></div>
+  </div>
+  <div id="out" class="panel"></div>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
